@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.minukan.twa",
+        "sha256_cert_fingerprints": ["1F:12:68:08:7E:28:25:84:34:76:CC:45:C0:9A:22:F8:23:90:ED:BC:15:F1:5D:6E:91:FC:51:E9:A4:2B:4E:79"]
+      }
+    }]
